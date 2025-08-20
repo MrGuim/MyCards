@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "MyCards",
+    "slug": "mycards",
+    "version": "0.0.1",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "scheme": "mycards",
+    "plugins": [
+      "expo-localization",
+      "expo-web-browser",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./src/assets/images/icons/icon.png",
+          "resizeMode": "cover",
+          "backgroundColor": "#BEDF29"
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera",
+          "recordAudioAndroid": false
+        }
+      ],
+      "./plugins/expo-linking.plugin.js",
+      "expo-dev-client",
+      [
+        "expo-asset",
+        {
+          "assets": [
+            "./src/assets/images/brands"
+          ]
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "icon": "./src/assets/images/icons/icon.png",
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "bundleIdentifier": "dev.mycards.app",
+      "appleTeamId": "X3TB5QWY2W"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/images/icons/adaptive-icon.png"
+      },
+      "softwareKeyboardLayoutMode": "resize",
+      "edgeToEdgeEnabled": true,
+      "package": "dev.mycards.app",
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    }
+  }
+}

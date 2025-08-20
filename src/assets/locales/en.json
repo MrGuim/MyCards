@@ -1,0 +1,71 @@
+{
+    "navigation": {
+        "settings": "Settings"
+    },
+    "common": {
+        "search": "Search",
+        "cancel": "Cancel"
+    },
+    "components": {
+        "add_card": "Add Card",
+        "sheets": {
+            "add_card": {
+                "title": "Add a new card",
+                "description": "Scan a barcode or a QR code to add a new card."
+            }
+        }
+    },
+    "screens": {
+        "cards": {
+            "title": "My Cards"
+        },
+        "add_card": {
+            "title": "Add a Card",
+            "custom": "Add custom"
+        },
+        "settings": {
+            "title": "Settings",
+            "preferences": {
+                "title": "Preferences",
+                "description": "Customize your app experience with various settings."
+            },
+            "language": {
+                "title": "Language",
+                "caption": "Defines the system language used in the application.",
+                "en": "English",
+                "es": "Español",
+                "fr": "Français",
+                "nl": "Nederlands"
+            },
+            "theme": {
+                "title": "Theme",
+                "caption": "Defines the theme used in the application.",
+                "light": "Light",
+                "dark": "Dark",
+                "system": "System default"
+            },
+            "support": {
+                "title": "Support",
+                "description": "If you need help or have questions, you can contact us via email or visit our support page.",
+                "contact": "Contact Us"
+            },
+            "legal": {
+                "title": "Legal",
+                "description": "View our legal documents including terms of service and privacy policy.",
+                "privacy": "Privacy Policy",
+                "terms": "Terms of Service"
+            },
+            "dev": {
+                "title": "Developer Options",
+                "description": "Access advanced settings for developers.",
+                "reset_app": "Reset App"
+            },
+            "version": "Version"
+        }
+    },
+    "accessibility": {
+        "common": {
+            "back": "Back"
+        }
+    }
+}
